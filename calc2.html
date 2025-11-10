@@ -1,0 +1,74 @@
+<html>
+<head>
+    <title>Scientific Calculator</title>
+    <style>
+  h1
+  {color:white;
+   font-size:50px;
+   font-family:Lucida Handwriting;
+  }
+        input[type="button"]{
+            width: 100px;
+            height: 100px;
+            font-size: 50px;
+		border-radius: 50px;
+border: 0px;
+background:#3c4043;
+color:#fff
+        }
+        input[type="text"]{
+            width: 500px;
+            height: 100px;
+            font-size: 60px;
+		border-radius: 20px;
+		border: 0px;
+background:#E8EAED
+        }
+.number{
+background:#e8e337 !important;
+color:black !important;
+}
+body
+{
+background-color:#282a2d ;
+}
+    </style>
+</head>
+<body align=center>
+    <h1>Scientific Calculator</h1>
+    <form name="calculator">
+        <input type="text" name="display" id="display">
+        <br></br>
+        <input type="button" value="&pi;" onclick="calculator.display.value += '3.14159265359'">
+        <input type="button" value="^" onclick="calculator.display.value += '**'">
+        <input type="button" value="(" onclick="calculator.display.value += '('"> 
+        <input type="button" value=")" onclick="calculator.display.value += ')'"> 
+        <input type="button" value="AC" onclick="calculator.display.value = ''">   
+        <br><br>
+        <input type="button" value="sin" onclick="calculator.display.value = Math.sin(calculator.display.value)">  
+        <input type="button" value="+" onclick="calculator.display.value += '+'">         
+        <input type="button" class="number" value="1" onclick="calculator.display.value += '1'">     
+        <input type="button" class="number" value="2" onclick="calculator.display.value += '2'">     
+        <input type="button" class="number" value="3" onclick="calculator.display.value += '3'">  
+        <br><br>
+        <input type="button" value="cos" onclick="calculator.display.value = Math.cos(calculator.display.value)">  
+        <input type="button" value="-" onclick="calculator.display.value += '-'"> 
+        <input type="button" class="number" value="4" onclick="calculator.display.value += '4'"> 
+        <input type="button" class="number" value="5" onclick="calculator.display.value += '5'"> 
+        <input type="button" class="number" value="6" onclick="calculator.display.value += '6'"> 
+        <br><br>
+        <input type="button" value="tan" onclick="calculator.display.value = Math.tan(calculator.display.value)"> 
+        <input type="button" value="&times;" onclick="calculator.display.value += '*'"> 
+        <input type="button" class="number" value="7" onclick="calculator.display.value += '7'"> 
+        <input type="button" class="number" value="8" onclick="calculator.display.value += '8'"> 
+        <input type="button" class="number" value="9" onclick="calculator.display.value += '9'"> 
+        <br><br>
+        <input type="button" value="log" onclick="calculator.display.value = Math.log10(calculator.display.value)"> 
+        <input type="button" value="/" onclick="calculator.display.value += '/'"> 
+        <input type="button" value="." onclick="calculator.display.value += '.'"> 
+        <input type="button" class="number" value="0" onclick="calculator.display.value += '0'"> 
+        <input type="button" value="=" onclick="calculator.display.value = eval(calculator.display.value)">  
+        <br><br>
+    </form>
+</body>
+</html>
